@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kilit · Deadlock istatistikleri</title>
+<meta name="description" content="Deadlock kahraman tier listesi, eşyalar, sıralama, canlı maçlar, rütbe dağılımı, buildler ve yamalar. Veriler deadlock-api.com üzerinden canlı alınır.">
+<meta name="theme-color" content="#0f1d19">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#view">İçeriğe geç</a>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="#tier"><span class="brand-name">Kilit</span><span class="brand-sub">Deadlock istatistikleri</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+    <nav id="nav" aria-label="Ana menü">
+      <ul>
+        <li><a href="#tier" data-route="tier">Tier listesi</a></li>
+        <li><a href="#kahramanlar" data-route="kahramanlar">Kahramanlar</a></li>
+        <li><a href="#esyalar" data-route="esyalar">Eşyalar</a></li>
+        <li><a href="#siralama" data-route="siralama">Sıralama</a></li>
+        <li><a href="#canli" data-route="canli">Canlı maçlar</a></li>
+        <li><a href="#rutbeler" data-route="rutbeler">Rütbeler</a></li>
+        <li><a href="#buildler" data-route="buildler">Build'ler</a></li>
+        <li><a href="#yamalar" data-route="yamalar">Yamalar</a></li>
+        <li><a href="#oyuncu" data-route="oyuncu">Oyuncu</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <span class="stamp" id="stamp" aria-live="polite">Son güncelleme: —</span>
+      <button class="btn" id="refresh" type="button">Yenile</button>
+    </div>
+  </div>
+</header>
+<main id="view" class="content"></main>
+<footer class="site-foot">
+  <p>Veriler: <a href="https://deadlock-api.com" target="_blank" rel="noopener">deadlock-api.com</a> (açık kaynak). Kilit, Valve ile bağlantılı değildir; Deadlock, Valve Corporation'ın ticari markasıdır.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
